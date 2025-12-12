@@ -1,0 +1,10 @@
+Training completed: 2025-12-07 23:35:09.619672
+Model: yolov8m.pt
+Epochs trained: 5
+Best model: runs\train\signature_stamp_detector_v2\weights\best.pt
+
+Validation Metrics:
+mAP50: 0.9886
+mAP50-95: 0.7725
+Precision: 0.9806
+Recall: 0.9884

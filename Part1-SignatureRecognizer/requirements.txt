@@ -1,0 +1,26 @@
+# Deep Learning and Computer Vision
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+
+# Image Processing
+Pillow>=10.0.0
+pdf2image>=1.16.3
+
+# Data Processing
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# Annotation Tool (for manual labeling)
+labelImg>=1.8.6
+
+# For PDF to image conversion (system dependencies may be needed)
+# Windows: Download and install poppler from https://github.com/oschwartz10612/poppler-windows/releases/
+# Linux: sudo apt-get install poppler-utils
+# macOS: brew install poppler
+

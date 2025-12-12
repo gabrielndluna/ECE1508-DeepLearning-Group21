@@ -1,0 +1,12 @@
+train: train/images
+val: train/images
+
+nc: 1
+names: ['signature-stamps']
+
+roboflow:
+  workspace: signaturedetection-8dx80
+  project: signature_detection-48ioc
+  version: 2
+  license: Private
+  url: https://app.roboflow.com/signaturedetection-8dx80/signature_detection-48ioc/2
