@@ -8,4 +8,8 @@ The model was trained on a custom dataset of 50 labeled stamp images and validat
 | **Legibility** | Unreliable on cursive | ~90% Character Accuracy | High |
  
 Run Instruction:
-Clone the repo, training file requires a folder called “Samples” in its folder, and inference require a fine_tuned_model folder.
+Clone the repo.
+ 
+If you are interested in reproducing training, evaluate Character Error Rate or do comparison between baseline and model with adapter, run GOT_OCR_2_Training.ipynb as instructed by the notebook.
+ 
+Otherwise, if you are just interested in inference(give an image and receive a text output,) run GOT_OCR_2_Inference.ipynb. Make sure you change the value of “img_path.”
